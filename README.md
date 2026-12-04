@@ -1,17 +1,7 @@
-# Weather Advisor (ITMO 544 Final Project)
+# Weather Advisor
 
-A two-tier weather report app on AWS: NWS and Open-Meteo facts, Google Gemini advice, SES email with consent, DynamoDB, an ALB and two Auto Scaling Groups. All deployment code is Python.
+A two-tier web app on AWS that turns a US ZIP code and date into a Morning and Night weather report with AI clothing advice. Built as my ITMO 544 (Cloud Computing, Illinois Tech) final project.
 
-## Deliverables
+**Stack:** Python, Flask, AWS (EC2, ALB, Auto Scaling, DynamoDB, S3, SES, SSM, IAM), boto3, pytest, moto, Google Gemini API
 
-| # | Deliverable | Where |
-|---|---|---|
-| 1 | Architecture document | docs/architecture.md, with the decision table in docs/decisions.md and the threat table in docs/threats.md |
-| 2 | Source map and API report | docs/source_map.md, with the real recorded responses in fixtures/ |
-| 3 | Report definition | docs/report_definition.md |
-| 4 | Code | wx/ (application logic), tiers/ (the two apps), deploy/ (Python stack and boot script), create_stack.py, delete_stack.py, verify_deleted.py, store_gemini_key.py, tests/ |
-| 5 | Test evidence | docs/test_evidence.md |
-| 6 | Cost report | docs/cost_report.md (output of budget.py) |
-| 7 | Live demonstration | In class |
-| 8 | Reflection | docs/reflection.md |
-| 9 | SLAs of the APIs and AWS services | docs/sla.md |
+**Results:** about 300 automated tests; p95 latency 30 to 50 ms against a 120 ms SLO; 100% of requests served with an instance terminated; full teardown in about 100 seconds; under $0.20 total AWS cost.
