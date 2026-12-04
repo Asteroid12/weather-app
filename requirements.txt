@@ -1,0 +1,8 @@
+boto3>=1.34
+requests>=2.31
+flask>=3,<4
+waitress>=3,<4
+tzdata
+qrcode
+pytest>=8.0
+moto[ec2,elbv2,autoscaling,iam,s3,ssm,dynamodb,ses,sts]>=5.0

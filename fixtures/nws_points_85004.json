@@ -1,0 +1,112 @@
+{
+    "@context": [
+        "https://geojson.org/geojson-ld/geojson-context.jsonld",
+        {
+            "@version": "1.1",
+            "wx": "https://api.weather.gov/ontology#",
+            "s": "https://schema.org/",
+            "geo": "http://www.opengis.net/ont/geosparql#",
+            "unit": "http://codes.wmo.int/common/unit/",
+            "@vocab": "https://api.weather.gov/ontology#",
+            "geometry": {
+                "@id": "s:GeoCoordinates",
+                "@type": "geo:wktLiteral"
+            },
+            "city": "s:addressLocality",
+            "state": "s:addressRegion",
+            "distance": {
+                "@id": "s:Distance",
+                "@type": "s:QuantitativeValue"
+            },
+            "bearing": {
+                "@type": "s:QuantitativeValue"
+            },
+            "value": {
+                "@id": "s:value"
+            },
+            "unitCode": {
+                "@id": "s:unitCode",
+                "@type": "@id"
+            },
+            "forecastOffice": {
+                "@type": "@id"
+            },
+            "forecastGridData": {
+                "@type": "@id"
+            },
+            "publicZone": {
+                "@type": "@id"
+            },
+            "county": {
+                "@type": "@id"
+            }
+        }
+    ],
+    "id": "https://api.weather.gov/points/33.4557,-112.0686",
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [
+            -112.0686,
+            33.4557
+        ]
+    },
+    "properties": {
+        "@id": "https://api.weather.gov/points/33.4557,-112.0686",
+        "@type": "wx:Point",
+        "cwa": "PSR",
+        "type": "land",
+        "forecastOffice": "https://api.weather.gov/offices/PSR",
+        "gridId": "PSR",
+        "gridX": 159,
+        "gridY": 58,
+        "forecast": "https://api.weather.gov/gridpoints/PSR/159,58/forecast",
+        "forecastHourly": "https://api.weather.gov/gridpoints/PSR/159,58/forecast/hourly",
+        "forecastGridData": "https://api.weather.gov/gridpoints/PSR/159,58",
+        "observationStations": "https://api.weather.gov/gridpoints/PSR/159,58/stations",
+        "relativeLocation": {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -112.0901324,
+                    33.5721544
+                ]
+            },
+            "properties": {
+                "city": "Phoenix",
+                "state": "AZ",
+                "distance": {
+                    "unitCode": "wmoUnit:m",
+                    "value": 0
+                },
+                "bearing": {
+                    "unitCode": "wmoUnit:degree_(angle)",
+                    "value": 0
+                }
+            }
+        },
+        "forecastZone": "https://api.weather.gov/zones/forecast/AZZ543",
+        "county": "https://api.weather.gov/zones/county/AZC013",
+        "fireWeatherZone": "https://api.weather.gov/zones/fire/AZZ132",
+        "timeZone": "America/Phoenix",
+        "radarStation": "KIWA",
+        "astronomicalData": {
+            "sunrise": "2026-11-17T07:01:50-07:00",
+            "sunset": "2026-11-17T17:24:44-07:00",
+            "transit": "2026-11-17T12:13:17-07:00",
+            "civilTwilightBegin": "2026-11-17T06:35:26-07:00",
+            "civilTwilightEnd": "2026-11-17T17:51:08-07:00",
+            "nauticalTwilightBegin": "2026-11-17T06:05:21-07:00",
+            "nauticalTwilightEnd": "2026-11-17T18:21:13-07:00",
+            "astronomicalTwilightBegin": "2026-11-17T05:35:47-07:00",
+            "astronomicalTwilightEnd": "2026-11-17T18:50:47-07:00"
+        },
+        "nwr": {
+            "transmitter": "KEC94",
+            "sameCode": "004013",
+            "areaBroadcast": "https://api.weather.gov/radio/KEC94/broadcast",
+            "pointBroadcast": "https://api.weather.gov/points/33.4557,-112.0686/radio"
+        }
+    }
+}
